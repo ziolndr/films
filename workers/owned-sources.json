@@ -1,0 +1,9 @@
+{
+  "vertical": "films",
+  "sources": [
+    "entertainment",
+    "multiformat",
+    "films",
+    "tmdb"
+  ]
+}

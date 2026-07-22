@@ -15,7 +15,6 @@
     "documentary"
   ],
   "sources": [
-    "entertainment",
     "multiformat"
   ],
   "tagline": "Find what you are actually trying to watch.",
@@ -26,5 +25,7 @@
     "something furious that still believes in love"
   ],
   "accent": "#ffc9c9",
-  "renderer": "film-v1"
+  "renderer": "film-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/films"
 }
