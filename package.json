@@ -1,0 +1,9 @@
+{
+  "name": "agi-films",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Find what you are actually trying to watch.",
+  "scripts": {
+    "dev": "python3 server.py --port 8814"
+  }
+}

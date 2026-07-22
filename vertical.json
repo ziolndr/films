@@ -1,0 +1,30 @@
+{
+  "slug": "films",
+  "name": "FILMS",
+  "repo": "agi-films",
+  "domain": "films.actualgeneralintelligence.com",
+  "filter": "films",
+  "types": [
+    "film",
+    "movie",
+    "short",
+    "video",
+    "series",
+    "tv",
+    "show",
+    "documentary"
+  ],
+  "sources": [
+    "entertainment",
+    "multiformat"
+  ],
+  "tagline": "Find what you are actually trying to watch.",
+  "placeholder": "Describe the film, atmosphere, conflict, or feeling.",
+  "examples": [
+    "a beautiful film about a person becoming impossible to control",
+    "a documentary about systems hiding in plain sight",
+    "something furious that still believes in love"
+  ],
+  "accent": "#ffc9c9",
+  "renderer": "film-v1"
+}
